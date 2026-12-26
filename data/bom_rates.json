@@ -1,0 +1,14 @@
+{
+  "panel_wattage_wp": 540,
+  "area_per_kw_sqft": 100,
+  "wind_load_safety_factor": 1.25,
+  "structure_steel_kg_per_kw": 38.5,
+  "dc_cable_meters_per_kw": 12.0,
+  "ac_cable_meters_base": 15.0,
+  "sla_days": {
+    "Site Survey": 2,
+    "Material Dispatch": 4,
+    "Structure & Panel Mounting": 7,
+    "Net Metering & Commissioning": 14
+  }
+}
