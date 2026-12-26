@@ -1,0 +1,6 @@
+site_id,customer_name,city,shadow_free_sqft,roof_type,current_stage,days_in_stage,assigned_technician,customer_status
+RJ-JPR-101,Amit Sharma,Jaipur,550,RCC Flat,Structure & Panel Mounting,8,Rakesh Kumar,Pending Inspection
+RJ-JPR-102,Meena Verma,Jaipur,320,RCC Flat,Site Survey,1,Suresh Yadav,On Track
+RJ-JPR-103,Vikram Rathore,Jaipur,850,Metal Shed,Material Dispatch,5,Rakesh Kumar,Delayed - Material
+RJ-JPR-104,Sunita Agarwal,Jaipur,450,RCC Flat,Net Metering & Commissioning,10,Deepak Meena,On Track
+RJ-SKR-105,Rajesh Choudhary,Sikar,620,RCC Flat,Site Survey,3,Suresh Yadav,Delayed - Survey
