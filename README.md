@@ -24,6 +24,7 @@ solar-project-ops-tracker/
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
+├── app.py                  <-- New interactive Streamlit dashboard
 ├── data/
 │   ├── sample_sites.csv
 │   └── bom_rates.json
