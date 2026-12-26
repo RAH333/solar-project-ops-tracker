@@ -17,7 +17,7 @@ python src/report_generator.py
 ```
 
 
-
+```
 # solar-project-ops-tracker
 rooftop solar installation tracking, site survey validation, material/BOS estimation, technician scheduling, and SLA monitoring
 solar-project-ops-tracker/
@@ -32,4 +32,4 @@ solar-project-ops-tracker/
     ├── site_survey.py
     ├── scheduler.py
     └── report_generator.py
-    
+```
