@@ -10,11 +10,10 @@ An end-to-end Python operations management tool designed for **Solar Project Coo
 
 ## Quick Start
 ```bash
-git clone https://github.com
-cd solar-project-ops-tracker
+git clone https://github.com/RAH333/solar-project-ops-tracker.git
 pip install -r requirements.txt
-python src/report_generator.py
 
+# python src/report_generator.py
 # Run CLI daily report
 python src/report_generator.py
 
