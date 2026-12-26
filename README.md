@@ -14,9 +14,13 @@ git clone https://github.com
 cd solar-project-ops-tracker
 pip install -r requirements.txt
 python src/report_generator.py
+
+# Run CLI daily report
+python src/report_generator.py
+
+# Launch interactive web dashboard
+streamlit run app.py
 ```
-
-
 ```
 # solar-project-ops-tracker
 rooftop solar installation tracking, site survey validation, material/BOS estimation, technician scheduling, and SLA monitoring
